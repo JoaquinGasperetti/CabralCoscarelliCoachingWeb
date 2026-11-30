@@ -2,3 +2,99 @@
 @media(max-width:850px){.site-header{padding:0 5%;height:76px}.site-nav{gap:20px}.hero{padding-left:8%;padding-right:8%;min-height:580px}.hero-art{height:420px}.section-shell{padding-left:7%;padding-right:7%}.about,.process,.faq{grid-template-columns:160px 1fr;gap:35px}.about-columns{gap:30px}.credentials>div{padding:0 14px}.offerings-heading{grid-template-columns:210px 1fr}.app-layout{gap:35px}.offer-card{padding:20px;min-height:390px}}
 @media(max-width:640px){html{scroll-padding-top:72px}.site-header{height:72px}.brand-mark{width:35px;height:35px}.brand-name{font-size:9px}.menu-toggle{display:flex;flex-direction:column;gap:5px;border:0;background:none;padding:10px}.menu-toggle span{display:block;width:21px;height:1px;background:var(--green)}.site-nav{position:absolute;top:71px;left:0;right:0;background:var(--paper);padding:17px 6% 23px;display:none;align-items:stretch;gap:0;border-bottom:1px solid var(--line);box-shadow:0 10px 18px rgba(21,33,58,.06)}.site-nav.open{display:flex;flex-direction:column}.site-nav>a:not(.nav-cta){padding:10px 0;border-bottom:1px solid var(--line)}.nav-cta{margin-top:15px;text-align:center}.hero{grid-template-columns:1fr;padding:66px 7% 54px;gap:39px}.hero h1{font-size:clamp(44px,13vw,64px)}.hero-intro{font-size:13px}.hero-note{margin-top:28px}.hero-art{height:min(410px,105vw);width:87%;justify-self:center}.hero-index{display:none}.intro-band{padding:70px 8% 75px}.intro-band h2{font-size:32px}.intro-band h2 br{display:none}.intro-band>p:last-of-type{font-size:12px}.about,.process,.faq{grid-template-columns:1fr;gap:24px;padding-top:76px;padding-bottom:82px}.about-label{font-size:8px}.section-shell h2{font-size:44px}.about-columns{grid-template-columns:1fr;gap:25px}.about-aside{padding-left:17px}.credentials{flex-wrap:wrap;gap:18px;margin-top:35px}.credentials>div{padding:0 13px 0 0;border:0}.credentials strong{font-size:20px}.credentials span{font-size:8px}.offerings{padding:75px 0 79px}.offerings-heading{grid-template-columns:1fr;gap:28px;margin-bottom:35px}.offer-grid{grid-template-columns:1fr;gap:12px}.offer-card{min-height:300px;padding:23px}.offer-program{transform:none;min-height:350px}.offer-card h3{font-size:27px}.offer-program h3{font-size:32px}.steps article{grid-template-columns:37px 1fr}.app-section{padding:70px 0 73px}.app-layout{grid-template-columns:1fr;gap:35px}.phone-wrap{height:300px;order:2}.phone{transform:rotate(-4deg) scale(.82)}.phone-flower{right:13%;top:-2px}.app-copy h2{font-size:48px}.faq-content h2{margin-bottom:27px}.contact{padding:76px 7% 68px}.contact h2{font-size:44px}.contact-ornament{right:-38px;top:12px;font-size:100px}.site-footer{padding:22px 7%;gap:16px;flex-wrap:wrap}.site-footer>span:nth-child(2){display:none}.floating-whatsapp{width:46px;height:46px;right:14px;bottom:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Ajustes de legibilidad y composición solicitados en la revisión */
+body { font-size: 17px; }
+.site-header { padding-left: 5.5%; padding-right: 5.5%; }
+.site-nav { gap: 32px; font-size: 15px; }
+.brand-name { font-size: 12px; }
+.brand-name small { font-size: 10px; }
+.eyebrow { font-size: 12px; }
+.hero { padding-left: 8%; padding-right: 8%; }
+.hero-copy { max-width: 620px; }
+.hero-intro, .about-columns > p, .offer-card p, .process .steps p, .faq-list details p, .app-copy > p:not(.eyebrow) { font-size: 16px; }
+.button { font-size: 14px; min-height: 56px; }
+.text-link { font-size: 14px; }
+.hero-note { font-size: 12px; }
+.intro-band > p:last-of-type { font-size: 16px; }
+.section-shell { max-width: 1480px; padding-left: 52px; padding-right: 52px; }
+.about, .process, .faq { gap: 74px; padding-top: 128px; padding-bottom: 132px; }
+.about { grid-template-columns: minmax(260px, 0.72fr) minmax(0, 1.8fr); align-items: start; }
+.about-person { max-width: 390px; }
+.about-portrait { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 32%; border-radius: 2px; }
+.about-person .about-label { margin-top: 17px; }
+.portrait-caption { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: 11px; letter-spacing: .1em; color: var(--muted); }
+.portrait-caption strong { color: var(--green); letter-spacing: .15em; }
+.about-columns { grid-template-columns: 1.15fr .85fr; gap: 56px; }
+.about-aside p { font-size: 21px; }
+.credentials strong { font-size: 30px; }
+.credentials span { font-size: 12px; }
+.credential-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border-top: 1px solid var(--line); padding-top: 20px; margin-top: 25px; }
+.credential-label { font-size: 10px; color: var(--muted); letter-spacing: .16em; font-weight: 700; margin-right: 5px; }
+.credential-links a { display: flex; align-items: center; gap: 11px; min-height: 54px; padding: 8px 14px; background: #fff; border: 1px solid var(--line); color: var(--ink); }
+.credential-links a:hover { border-color: var(--green); }
+.credential-links b { color: var(--green); font: 700 16px var(--sans); letter-spacing: .08em; }
+.credential-links small { font-size: 11px; color: var(--muted); }
+.offerings { padding-top: 112px; padding-bottom: 125px; }
+.offerings-heading { grid-template-columns: 350px 1fr; }
+.offer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.offer-card { min-height: 400px; padding: 30px; }
+.offer-card h3 { font-size: 32px; }
+.offer-card .card-link { font-size: 13px; }
+.offer-top { font-size: 10px; }
+.tag { font-size: 9px; }
+.offer-program { transform: translateY(-10px); }
+.offer-politics { background: #fff; }
+.offer-outdoor { background: var(--brand-soft, #DDE8F9); }
+.process .steps h3 { font-size: 16px; }
+.faq-list summary { font-size: 16px; padding: 22px 0; }
+.contact-intro { font-size: 16px; }
+.contact-form label { font-size: 12px; }
+.contact-form input, .contact-form select { font-size: 15px; }
+.form-note { font-size: 11px; }
+.instagram-link { font-size: 13px; }
+.app-note { font-size: 11px; }
+.site-footer { font-size: 12px; }
+.floating-whatsapp { width: auto; min-width: 200px; height: 66px; right: 26px; bottom: 26px; border-radius: 999px; padding: 0 22px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 15px; font-weight: 700; letter-spacing: .01em; }
+.floating-whatsapp svg { width: 29px; height: 29px; flex-shrink: 0; }
+@media (max-width: 1100px) {
+  .section-shell { padding-left: 6%; padding-right: 6%; }
+  .about { grid-template-columns: minmax(230px, .7fr) minmax(0, 1.5fr); gap: 42px; }
+  .about-columns { gap: 28px; }
+  .offer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .offer-program { transform: none; }
+  .offerings-heading { grid-template-columns: 240px 1fr; }
+}
+@media (max-width: 850px) {
+  body { font-size: 16px; }
+  .site-nav { gap: 17px; font-size: 13px; }
+  .about { grid-template-columns: 240px minmax(0, 1fr); gap: 30px; }
+  .about-portrait { aspect-ratio: 3 / 4; }
+  .about-columns { grid-template-columns: 1fr; gap: 24px; }
+  .offerings-heading { grid-template-columns: 200px 1fr; }
+  .offer-card { min-height: 360px; padding: 24px; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .site-nav { font-size: 15px; }
+  .section-shell { padding-left: 7%; padding-right: 7%; }
+  .about { grid-template-columns: 1fr; gap: 25px; }
+  .about-person { max-width: 100%; }
+  .about-portrait { width: min(100%, 340px); aspect-ratio: 4 / 5; margin: 0 auto; }
+  .about-person .about-label { margin-top: 13px; }
+  .portrait-caption { max-width: 340px; margin: 10px auto 0; }
+  .about-columns > p, .offer-card p, .process .steps p, .faq-list details p, .app-copy > p:not(.eyebrow) { font-size: 15px; }
+  .credentials { gap: 15px; }
+  .credentials strong { font-size: 23px; }
+  .credentials span { font-size: 11px; }
+  .credential-links { align-items: stretch; }
+  .credential-label { flex-basis: 100%; }
+  .credential-links a { flex: 1 1 100%; justify-content: flex-start; }
+  .credential-links small { font-size: 11px; }
+  .offer-grid { grid-template-columns: 1fr; }
+  .offer-card { min-height: 310px; padding: 23px; }
+  .offer-card h3 { font-size: 29px; }
+  .offerings-heading { grid-template-columns: 1fr; }
+  .floating-whatsapp { min-width: 190px; height: 58px; right: 14px; bottom: 14px; font-size: 14px; padding: 0 17px; }
+  .floating-whatsapp svg { width: 25px; height: 25px; }
+}

@@ -2,7 +2,7 @@
 
 Sitio estático para GitHub Pages. No necesita dependencias ni proceso de compilación.
 
-La identidad visual toma del proyecto de la app el azul principal `#004AAD`, los neutros azulados y el acento dorado. Los logos de Cabral Coscarelli están en `assets/`.
+La identidad visual toma del proyecto de la app el azul principal `#004AAD`, los neutros azulados y el acento dorado. Los logos de Cabral Coscarelli y la foto de Priscila están en `assets/`.
 
 ## Vista local
 
@@ -15,8 +15,8 @@ En el repositorio, abrí **Settings → Pages**, elegí **Deploy from a branch**
 ## Contenido para revisar antes de publicar
 
 - Confirmar que el número de WhatsApp y el enlace de Instagram sean los canales que se quieren mostrar.
-- Revisar el nombre, las credenciales y la descripción de los servicios.
+- Revisar los textos, las credenciales y la descripción de los servicios con Priscila.
 - Confirmar fechas y modalidad del programa **Tu profesión, tu empresa**.
-- Reemplazar la ilustración de marca por una foto aprobada, si se desea una imagen personal.
+- Si Priscila comparte sus insignias personales vigentes de acreditación, se pueden agregar junto a los enlaces institucionales.
 
 El formulario prepara un mensaje con el nombre y el tema elegido, y lo abre en WhatsApp. El sitio no guarda ni envía datos a un servidor.
